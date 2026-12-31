@@ -1,0 +1,75 @@
+{
+  "name": "porcelain-theme",
+  "displayName": "Porcelain Theme",
+  "description": "Cool porcelain-inspired VS Code themes with distinct cobalt, celadon and fencai syntax colors.",
+  "version": "0.3.0",
+  "publisher": "alvillynl",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "light-theme",
+    "dark-theme",
+    "porcelain",
+    "jingdezhen",
+    "blue-and-white",
+    "cobalt",
+    "celadon",
+    "fencai",
+    "syntax-highlighting",
+    "visual-studio-code",
+    "vscodium"
+  ],
+  "galleryBanner": {
+    "color": "#EAF1F7",
+    "theme": "light"
+  },
+  "preview": true,
+  "contributes": {
+    "themes": [
+      {
+        "label": "Porcelain",
+        "uiTheme": "vs",
+        "path": "./themes/porcelain-color-theme.json"
+      },
+      {
+        "label": "Porcelain Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/porcelain-dark-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package",
+    "validate": "node scripts/validate.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sibunut/porcelain-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sibunut/porcelain-theme/issues"
+  },
+  "homepage": "https://github.com/sibunut/porcelain-theme#readme",
+  "author": {
+    "name": "Sibun"
+  },
+  "files": [
+    "themes/**",
+    "assets/**",
+    "README.md",
+    "README.ru.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "SECURITY.md"
+  ]
+}
